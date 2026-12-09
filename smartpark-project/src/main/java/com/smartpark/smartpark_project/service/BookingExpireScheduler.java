@@ -21,7 +21,7 @@ public class BookingExpireScheduler {
 	
 	@Scheduled(fixedRate = 60000)
 	@Transactional
-	public void expirePendingBookings() {
+	public void expirePendingBookingss() {
 		List<Booking> expiredBookings =bookingRepository
 									.findByStatusAndPaymentExpiresAtBefore(
 											BookingStatus.PENDING_PAYMENT,
